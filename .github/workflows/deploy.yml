@@ -29,6 +29,8 @@ jobs:
         run: npm ci --registry=https://registry.npmjs.org/
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Build site
         run: npm run build -- --base=/cuda-learning-workbench/
       - name: Upload Pages artifact
