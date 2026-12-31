@@ -1,0 +1,19 @@
+.github/workflows/deploy.yml
+  s_4dddd1188fdb89::t_4588aeaa1ab3bd 32-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "4ebd3ee69e2eb94daf81b6d674e140c466abdb46",
+  "prompts": {},
+  "sessions": {
+    "s_4dddd1188fdb89": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "43cfd1a0-fb9e-4d13-8aa9-157576fdcace",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "liuhang77 <liuhang77@jd.com>"
+    }
+  }
+}
